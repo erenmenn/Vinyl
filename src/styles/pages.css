@@ -1,0 +1,30 @@
+.browse-page,
+.my-list-page {
+  padding-top: 80px;
+  min-height: 100vh;
+}
+
+.browse-content,
+.my-list-content {
+  padding: 40px 0;
+}
+
+.browse-content h1,
+.my-list-content h1 {
+  font-size: 36px;
+  margin-bottom: 30px;
+  padding: 0 50px;
+}
+
+.rows-container {
+  margin-top: -100px;
+  position: relative;
+  z-index: 10;
+}
+
+.empty-list {
+  text-align: center;
+  padding: 100px 20px;
+  color: var(--netflix-gray);
+  font-size: 18px;
+}

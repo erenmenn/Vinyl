@@ -1,0 +1,114 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 50px;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.7), transparent);
+  z-index: 100;
+  transition: background-color 0.3s ease;
+}
+
+.navbar.scrolled {
+  background-color: var(--netflix-black);
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: var(--netflix-red);
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--netflix-gray);
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-icon {
+  font-size: 20px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.nav-icon:hover {
+  opacity: 0.7;
+}
+
+.user-menu {
+  position: relative;
+  cursor: pointer;
+}
+
+.user-icon {
+  font-size: 32px;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: rgba(0,0,0,0.9);
+  padding: 10px;
+  border-radius: 4px;
+  min-width: 150px;
+}
+
+.user-menu:hover .dropdown {
+  display: block;
+}
+
+.dropdown button {
+  width: 100%;
+  padding: 10px;
+  background-color: transparent;
+  color: white;
+  border: 1px solid white;
+  border-radius: 4px;
+  margin-top: 10px;
+}
+
+.dropdown button:hover {
+  background-color: white;
+  color: black;
+}
+
+.login-btn {
+  padding: 8px 16px;
+  background-color: var(--netflix-red);
+  color: white;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.login-btn:hover {
+  background-color: #f40612;
+}

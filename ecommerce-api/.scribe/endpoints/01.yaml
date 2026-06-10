@@ -1,0 +1,248 @@
+name: Categories
+description: |-
+
+  APIs for managing product categories
+endpoints:
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: api/categories
+    metadata:
+      custom: []
+      groupName: Categories
+      groupDescription: |-
+
+        APIs for managing product categories
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'List Categories'
+      description: 'Get a list of all categories.'
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '[{"id":1,"name":"Similique","slug":"similique","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":2,"name":"Quisquam","slug":"quisquam","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":3,"name":"Id","slug":"id","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":4,"name":"Dicta","slug":"dicta","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":5,"name":"Harum","slug":"harum","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":6,"name":"Aut","slug":"aut","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":7,"name":"Voluptatem","slug":"voluptatem","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":8,"name":"Qui","slug":"qui","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":9,"name":"Vitae","slug":"vitae","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":10,"name":"Nihil","slug":"nihil","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":11,"name":"Mollitia","slug":"mollitia","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":12,"name":"Nisi","slug":"nisi","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":13,"name":"Sequi","slug":"sequi","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":14,"name":"Sunt","slug":"sunt","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":15,"name":"Et","slug":"et","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":16,"name":"Consectetur","slug":"consectetur","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":17,"name":"Eos","slug":"eos","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":18,"name":"Est","slug":"est","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":19,"name":"Quod","slug":"quod","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":20,"name":"Dolor","slug":"dolor","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":21,"name":"Facere","slug":"facere","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":22,"name":"Dolorem","slug":"dolorem","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":23,"name":"Doloribus","slug":"doloribus","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":24,"name":"Non","slug":"non","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":25,"name":"Nesciunt","slug":"nesciunt","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":26,"name":"Magnam","slug":"magnam","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":27,"name":"Suscipit","slug":"suscipit","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":28,"name":"Fuga","slug":"fuga","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":29,"name":"Dolores","slug":"dolores","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":30,"name":"Ullam","slug":"ullam","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":31,"name":"Quae","slug":"quae","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":32,"name":"Iste","slug":"iste","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":33,"name":"Molestias","slug":"molestias","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":34,"name":"Ut","slug":"ut","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"},{"id":35,"name":"Voluptas","slug":"voluptas","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"}]'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: 'api/categories/{category_id}'
+    metadata:
+      custom: []
+      groupName: Categories
+      groupDescription: |-
+
+        APIs for managing product categories
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Show Category'
+      description: 'Get details of a specific category.'
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      category_id:
+        custom: []
+        name: category_id
+        description: 'The ID of the category.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      category_id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '{"id":1,"name":"Similique","slug":"similique","created_at":"2026-06-09T07:54:10.000000Z","updated_at":"2026-06-09T07:54:10.000000Z"}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - POST
+    uri: api/categories
+    metadata:
+      custom: []
+      groupName: Categories
+      groupDescription: |-
+
+        APIs for managing product categories
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Create Category'
+      description: 'Create a new category.'
+      authenticated: true
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      name:
+        custom: []
+        name: name
+        description: 'The name of the category.'
+        required: true
+        example: Electronics
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      name: Electronics
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - PUT
+    uri: 'api/categories/{category_id}'
+    metadata:
+      custom: []
+      groupName: Categories
+      groupDescription: |-
+
+        APIs for managing product categories
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Update Category'
+      description: 'Update a specific category.'
+      authenticated: true
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      category_id:
+        custom: []
+        name: category_id
+        description: 'The ID of the category.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      category_id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      name:
+        custom: []
+        name: name
+        description: 'The name of the category.'
+        required: true
+        example: Gadgets
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      name: Gadgets
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - DELETE
+    uri: 'api/categories/{category_id}'
+    metadata:
+      custom: []
+      groupName: Categories
+      groupDescription: |-
+
+        APIs for managing product categories
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Delete Category'
+      description: 'Delete a specific category.'
+      authenticated: true
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      category_id:
+        custom: []
+        name: category_id
+        description: 'The ID of the category.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      category_id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
